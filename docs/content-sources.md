@@ -8,7 +8,7 @@ Primary source: the newer `Rifatur_Rahman_CV (1).pdf` supplied in Downloads. Bot
 
 The LinkedIn destination `https://www.linkedin.com/in/rifatur-rahman11/` is verified from the CV's link annotation. LinkedIn returns HTTP 999 to automated retrieval; that restriction does not establish a broken profile. The site uses the supplied actual URL.
 
-CV SHA-256: `2c7cfe202477509c94df4014b6317d26a959300b9b53a8e91a8164c557b5ce8d`. The public and built copies must retain these bytes. The redesign's explicitly supplied `Rifatur_Rahman_CV (1).pdf` was checked and matches this existing copy exactly; it was copied unchanged, not regenerated or replaced with an older CV.
+The downloadable CV was replaced on 12 November 2026 with the user-supplied `Rifatur_Rahman.pdf`. The published file is an unchanged copy. SHA-256: `9f82eac9ade8b6ce1fea78986d4b298d4cb34885fc2293081f861ccde74d5adb`.
 
 ## Supplied redesign photographs
 

@@ -130,7 +130,7 @@ test('CV is the exact supplied PDF, downloads, and shared static assets exist', 
   expect(cv.headers()['content-type']).toContain('application/pdf')
   const bytes = await cv.body()
   expect(bytes.subarray(0, 5).toString()).toBe('%PDF-')
-  expect(createHash('sha256').update(bytes).digest('hex')).toBe('2c7cfe202477509c94df4014b6317d26a959300b9b53a8e91a8164c557b5ce8d')
+  expect(createHash('sha256').update(bytes).digest('hex')).toBe('9f82eac9ade8b6ce1fea78986d4b298d4cb34885fc2293081f861ccde74d5adb')
   const downloadEvent = page.waitForEvent('download')
   await page.getByRole('link', { name: 'Download CV', exact: true }).click()
   expect((await downloadEvent).suggestedFilename()).toBe('Rifatur_Rahman_CV.pdf')
