@@ -137,3 +137,9 @@
  .site-footer .next-page{font-size:10px;gap:9px;flex-wrap:wrap}
  .next-page>span{font-size:8px}
 }
+
+.conference {display:grid; grid-template-columns:minmax(0, 420px) 1fr; gap:clamp(24px,5vw,72px); align-items:center; margin:48px 0 0; padding-top:40px; border-top:1px solid var(--border)}
+.conference img {display:block; width:100%; height:auto; border:1px solid var(--border)}
+.conference h2 {font-size:clamp(24px,3vw,40px); letter-spacing:-.04em; margin:12px 0}
+.conference p:not(.eyebrow) {font-size:14px; line-height:1.7; margin-top:12px; max-width:48ch}
+@media(max-width:760px){.conference {grid-template-columns:1fr}.conference figcaption{grid-row:1}}
