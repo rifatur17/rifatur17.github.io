@@ -59,7 +59,7 @@ export function ResearchPage() {
   return <section id="research" tabIndex={-1} className="section destination research-section reveal"><div className="container">
         <SectionLabel number="04">RESEARCH & EXPLORATION</SectionLabel><div className="research-grid"><div className="research-heading"><p className="eyebrow blue">HUMAN–AI INTERACTION</p><h1 className="page-title" tabIndex={-1}>When a label<br /><span className="muted">goes unnoticed.</span></h1><span className="research-stamp">FIRST AUTHOR &amp; RESEARCH TEAM LEAD<br />IEEE ICCIT 2026 · PAPER 3205</span></div><div className="research-copy"><h2>{research.title}</h2><p>Does naming the source change how people respond? Our study examined source-label recall, trust, and self-reported anti-consumption responses to identical de-influencing content attributed to a human or AI.</p><p>Of 183 participants, 93 correctly identified the stated source, a result consistent with chance. As first author, I led the study design, data analysis, and writing.</p><div className="research-links"><ExternalLink href={research.paper}>Read manuscript</ExternalLink><ExternalLink href={research.repo}>Analysis & results</ExternalLink></div><ul className="stack" aria-label="Research analysis tools">{['Python', 'pandas', 'SciPy', 'scikit-learn'].map(x => <li key={x}>{x}</li>)}</ul></div></div>
         <div className="research-metrics">{research.metrics.map(metric => <div key={metric.label}><strong>{metric.value}</strong><h2>{metric.label}</h2><p>{metric.detail}</p></div>)}</div><p className="research-note">We evaluated both models using cross-validation. Their scores measure predictive accuracy and do not establish causation.</p>
-        <figure className="conference">
+        <figure className="certificate-feature">
           <a href="/assets/ICCIT-2026-3205.jpeg" target="_blank" rel="noopener noreferrer">
             <img src="/assets/ICCIT-2026-3205.jpeg" width="3000" height="2418" loading="lazy" alt="Open the full-size IEEE ICCIT 2026 Certificate of Presentation for Unnoticed Disclosure, paper 3205" />
           </a>
@@ -79,7 +79,21 @@ export function LeadershipPage() {
 }
 
 export function EducationPage() {
-  return <section id="education" tabIndex={-1} className="section destination education-section container reveal"><SectionLabel number="06">FOUNDATIONS & CONTINUED LEARNING</SectionLabel><div className="education-grid"><div><p className="eyebrow">EDUCATION</p><h1 className="page-title" tabIndex={-1}>Learning.<br /><span className="muted">Then building.</span></h1><h2>BSc in Computer Science & Engineering</h2><p>{profile.university} (AIUB)</p><p className="muted">Current CSE student · Dhaka, Bangladesh</p></div><div><p className="eyebrow">SELECTED COURSEWORK</p><ul className="coursework">{coursework.map(item => <li key={item}>{item}</li>)}</ul><p className="eyebrow certifications-label">CERTIFICATIONS & WORKSHOPS</p><div className="certification"><span>AI Engineering Bootcamp</span><span>OSTAD · 2025</span></div><div className="certification"><span>Networking Fundamentals</span><span>CISCO</span></div></div></div></section>
+  const certificate = '/assets/AIUB-Sustainable-Futures-2026.jpg'
+  return <section id="education" tabIndex={-1} className="section destination education-section container reveal"><SectionLabel number="06">FOUNDATIONS & CONTINUED LEARNING</SectionLabel><div className="education-grid"><div><p className="eyebrow">EDUCATION</p><h1 className="page-title" tabIndex={-1}>Learning.<br /><span className="muted">Then building.</span></h1><h2>BSc in Computer Science & Engineering</h2><p>{profile.university} (AIUB)</p><p className="muted">Current CSE student · Dhaka, Bangladesh</p></div><div><p className="eyebrow">SELECTED COURSEWORK</p><ul className="coursework">{coursework.map(item => <li key={item}>{item}</li>)}</ul><p className="eyebrow certifications-label">CERTIFICATIONS & WORKSHOPS</p><div className="certification"><span>AI Engineering Bootcamp</span><span>OSTAD · 2025</span></div><div className="certification"><span>Networking Fundamentals</span><span>CISCO</span></div></div></div>
+    <figure id="aiub-sustainable-futures" className="certificate-feature">
+      <a href={certificate} target="_blank" rel="noopener noreferrer">
+        <img src={certificate} width="5676" height="4068" loading="lazy" decoding="async"
+          alt="Open Rifatur Rahman’s AIUB Certificate of Achievement for completing all 17 SDG Game Challenges in a new tab" />
+      </a>
+      <figcaption>
+        <p className="eyebrow blue">CERTIFICATE OF ACHIEVEMENT</p>
+        <h2>AIUB Sustainable Futures 2026</h2>
+        <p>I completed all 17 SDG Game Challenges at American International University-Bangladesh, earning a stamp in my SDG Passport for each challenge. The games explored the United Nations Sustainable Development Goals through teamwork.</p>
+        <div className="research-links"><ExternalLink href={certificate}>View certificate</ExternalLink></div>
+      </figcaption>
+    </figure>
+  </section>
 }
 
 export function ContactPage() {
